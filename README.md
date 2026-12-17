@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/cryptokom-tech/smart-fridge-2am-judgement/rank.svg)](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/cryptokom-tech/smart-fridge-2am-judgement/reward.svg)](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-Entry for the [make.fun bounty "What Your Smart Fridge Judges You For at 2 AM"](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054).
+Entry for the [make.fun bounty "What Your Smart Fridge Judges You For at 2 AM"](https://make.fun/c/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054) ([bounty page](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)).
 
 ## The line
 
